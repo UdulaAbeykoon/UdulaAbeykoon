@@ -8,6 +8,7 @@ For the love building.
 
 </p>
 </div>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=udulaabeykoon&label=Profile%20views&color=0e75b6&style=flat" alt="udulaabeykoon" /> </p>
+  <img src="https://komarev.com/ghpvc/?username=udulaabeykoon&label=Profile%20views&color=0e75b6&style=flat&base=22131" alt="udulaabeykoon" />
+ </p>
 
 
